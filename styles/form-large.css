@@ -4,10 +4,4 @@
         max-width: 64rem;
         margin:auto;
     }
-    nav ul{
-    display: flex;
-    width: 100%;
-    justify-content:space-evenly;
-    align-items: center;
-    
-}
+   

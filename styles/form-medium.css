@@ -3,13 +3,7 @@
 
 
 /*----------- NAVIGATION --------------*/
-    nav ul {
-    display: flex;
-    width: 100%;
-    justify-content:space-evenly;
-    align-items: center;
     
-}
         margin-left: 2%;
     }
     nav ul li {border: none;}
