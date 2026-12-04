@@ -28,7 +28,7 @@ const products = [
 ];
 
 // Select the product dropdown
-const productSelect = document.querySelector("#attribute");
+const productSelect = document.querySelector("#productName");
 
 // Dynamically populate product options
 products.forEach((product) => {

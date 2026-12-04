@@ -12,6 +12,8 @@
        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles/form.css">
+    <link rel="stylesheet" href="styles/form-medium.css">
+    <link rel="stylesheet" href="styles/form-large.css">
     <script src="scripts/form.js" defer></script>
 </head>
 <body>
@@ -34,12 +36,12 @@
 
             <fieldset>
                 <legend>Product Information</legend>
-           
-                <label for="attribute"> Product Name: <span class="required">*</span></label>
-                <select id="attribute" name="attribute" required>
-                    <option value="" disabled selected>Choose a Product &#9662;</option>
-                </select>
 
+                <label for="productName">Product Name:</label>
+
+                <select id="productName" name="productName" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
             </fieldset>
 
             <fieldset>
@@ -51,25 +53,25 @@
                     &star;
                 </label>
 
-                <label class="rating" for="rating2"><input type="radio" id="rating2" name="rating" value="2"> 
+                <label class="rating" for="rating2"><input type="radio" id="rating2" name="rating" value="2" required> 
                     &star;&star;
                 </label>
                 
-                <label class="rating" for="rating3"><input type="radio" id="rating3" name="rating" value="3">
+                <label class="rating" for="rating3"><input type="radio" id="rating3" name="rating" value="3" required>
                     &star;&star;&star;
                 </label>
                 
-                <label class="rating" for="rating4"><input type="radio" id="rating4" name="rating" value="4">
+                <label class="rating" for="rating4"><input type="radio" id="rating4" name="rating" value="4" required>
                     &star;&star;&star;&star;
                 </label>
                 
-                <label class="rating" for="rating5"><input type="radio" id="rating5" name="rating" value="5">
+                <label class="rating" for="rating5"><input type="radio" id="rating5" name="rating" value="5" required>
                     &star;&star;&star;&star;&star;
                 </label>
                 
                 
                 <label for="date">Date of Installation:<span class="required">*</span>
-                    <input type="date" id="date" name="date" placeholder="mm/dd/yyyy" required>
+                    <input type="date" id="date" name="date" required>
                 </label>
             </fieldset>
 
