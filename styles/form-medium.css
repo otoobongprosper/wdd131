@@ -3,9 +3,8 @@
 
 
 /*----------- NAVIGATION --------------*/
-    
-        margin-left: 2%;
-    }
+
     nav ul li {border: none;}
     nav ul li a{padding: .5rem 2rem;}
     nav ul li a:hover {background-color: firebrick;}
+}
