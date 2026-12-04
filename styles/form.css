@@ -1,6 +1,6 @@
 :root{
     --primary-color: white;
-    --secondary-color: #bbb8ef;
+    --secondary-color: blue;
     --required-color: #e83535;
     --text-color: #0d0a0a;
     --background-color: #eee;
@@ -28,7 +28,7 @@ header{
     background-color: var(--secondary-color);
     margin-top: 3px;
     padding: 20px;
-    color: var(--text-color);
+    color: var(--primary-color);
     gap: 1rem;
 }
 
@@ -52,6 +52,7 @@ nav ul{
 }
 
 .navigation li a{
+    color: var(--primary-color);
     font-size: 1.2rem;
     font-weight: bold;
     text-decoration: none;
