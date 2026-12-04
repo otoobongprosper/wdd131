@@ -1,0 +1,149 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;}
+
+/*----------- apply a natural box layout model to all elements --------------*/
+* { -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box; }
+
+
+/*----------- BODY --------------*/
+body {
+    font-size: 16px;
+    font-family: Verdana, sans-serif;
+}
+
+
+/*----------- HEADER --------------*/
+header {
+    padding: .5rem 2%;
+    background-color: #ddd;
+}
+header h1 {margin: 0;}
+header h2 {margin: 0; font-weight: normal;}
+
+/*----------- NAVIGATION --------------*/
+nav {
+    background-color: #666;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+nav ul li {border-bottom: solid 1px #333;}
+nav ul li a {
+    display: block;
+    background-color: #444;
+    color: #eee;
+    padding: .5rem 0;
+    text-decoration: none;
+    font-size: .9rem;
+    text-align: center;
+}
+nav ul li.active a {
+    background-color: #000;
+    color: #fff;
+}
+/*----------- MAIN --------------*/
+main {
+    padding: 0 2%;
+    min-height: 20rem;
+}
+
+/*----------- FORM Styling--------------*/
+.webform1 {
+    width: 100%; 
+}
+
+.webform1 fieldset {
+    border: 1px solid #666;
+    border-radius: 5px;
+    padding: 1rem 2%;
+    margin: 2rem 0;
+}
+
+.webform1 legend {
+    color: #445ba9;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 0 .5rem;
+}
+
+.webform1 label {
+    display: block;
+    padding-top: 1rem;
+    font-size: .9rem;
+}
+
+.webform1 div{
+    padding-top: 1rem;
+    color: #445ba9;
+    font-size: 1.2rem;
+}
+
+.webform1 input[type="text"],
+.webform1 input[type="email"],
+.webform1 input[type="tel"],
+.webform1 input[type="url"],
+.webform1 input[type="checkbox"],
+.webform1 input[type="radio"],
+.webform1 select,
+.webform1 input[type="date"],
+.webform1 input[type="number"]{
+    display: block;
+    background-color: #eee;
+    width: 100%;
+    max-width: 30rem;
+    border: 1px solid #666;
+    border-radius: 5px;
+    padding: .5rem;
+    appearance: none;
+}
+
+.webform1 .form-label {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1rem;
+    margin: 1rem;
+    font-size: .9rem;
+}
+
+.webform1 input[type="submit"] {
+    background-color: #445ba9;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: .8rem;
+    width: 96%;
+    max-width: 30rem;
+    margin: -8rem 2% 2rem 2%;
+    font-size: 1rem;
+}
+
+.webform1 input:required{
+    border-bottom: 2px solid red;
+}
+
+.webform1 input:invalid{
+    border-right: 2px solid red;
+}
+
+.webform1 input:valid{
+    border-bottom: 2px solid green;
+}
+
+
+
+
+
+
+
+
+
+/*----------- FOOTER --------------*/
+footer {
+    background-color: #ddd;
+    padding: .5rem 2%;
+    text-align: center;
+}

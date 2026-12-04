@@ -1,0 +1,161 @@
+:root{
+    --primary-color: white;
+    --secondary-color: #bbb8ef;
+    --required-color: #e83535;
+    --text-color: #0d0a0a;
+    --background-color: #eee;
+    --font-family: "Roboto", sans-serif;
+    --border: 1px solid #b3afaf;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: var(--font-family);
+   
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--secondary-color);
+    margin-top: 3px;
+    padding: 20px;
+    color: var(--text-color);
+    gap: 1rem;
+}
+
+header h1{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding: 3px;
+}
+
+nav ul{
+    display: flex;
+    width: 100%;
+    justify-content:space-evenly;
+    align-items: center;
+    
+}
+
+.navigation li{
+    list-style: none;
+}
+
+.navigation li a{
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+   
+}
+
+/* Form Styling */
+
+.review-form{
+    width: 100%;
+    background-color: var(--background-color);
+    padding: 10px;
+}
+
+.review-form fieldset{
+    border: var(--border);
+    border-radius: 5px;
+    padding: 1rem 2%;
+    margin: 2rem 0;
+}
+
+.review-form .required{
+    color: var(--required-color);
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.review-form legend{
+    color: var(--text-color);
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 0 .8rem;
+}
+
+.review-form label{
+    display: block;
+    padding-top: 1rem;
+    font-size: .9rem;
+    color: var(--text-color);
+}
+
+.review-form div{
+    font-size: .9rem;
+}
+
+.review-form select,
+.review-form input[type="text"],
+.review-form input[type="date"],
+.review-form input[type="tel"],
+.review-form textarea{
+    display: block;
+    background-color: var(--background-color);
+    width: 100%;
+    max-width: 30rem;
+    border: var(--border);
+    border-radius: 5px;
+    padding: .8rem;
+    appearance: none;
+
+}
+
+.review-form .rating 
+{
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 1rem;
+    margin: 1rem;
+    font-size: .9rem;
+}
+
+.review-form input[type="radio"],
+.review-form input[type="checkbox"]{
+   
+    transform: scale(1.5);
+    margin-right: 6px;
+    
+}
+
+.review-form input[type="submit"]{
+    background-color: var(--required-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    padding: .8rem;
+    width: 96%;
+    max-width: 30rem;
+    margin: -8rem 2% 2rem 2%;
+    font-size: 1rem;
+   
+}
+
+.review-form input:required{
+    border-bottom: 2px solid red;
+}
+
+.review-form input:valid{
+    border-bottom: 2px solid green;
+}
+
+footer{
+     background-color: var(--secondary-color);
+    margin-top: 3px;
+    padding: 20px;
+    color: var(--text-color);
+    text-align: center;
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Fill Me In">
+<meta name="author" content="John Doe">
+
+<!-- This start file was build by Paul Cheney  -->
+<title>HTML5 Start Site by Paul Cheney</title>
+
+<!-- TELLS PHONES NOT TO LIE ABOUT THEIR WIDTH & stops the font from enlarging when a phone is turned sideways-->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+
+
+
+<!-- STYLE SHEETS -->
+<link href="css/normalize.css" rel="stylesheet">
+<!-- phone-default -->
+<link href="css/small.css" rel="stylesheet">
+<!-- enhance-tablet -->
+<link href="css/medium.css" rel="stylesheet">
+<!-- enhance-desktop -->
+<link href="css/large.css" rel="stylesheet">
+
+
+     
+</head>
+<body>
+<!-- HEADER HERE -->
+	<header>
+ <h1>Course Proposal</h1>
+        <h2>Designing Web Forms</h2>
+    </header>
+    
+    
+<!-- NAVIGATION HERE -->
+    <nav>
+        <ul>
+            <li><a href="#">About</a></li>
+            <li class="active"><a href="#">Propose</a></li>
+            <li><a href="#">Winners</a></li>
+            <li><a href="#">Contact</a></li>    
+        </ul>
+    </nav>
+    
+    
+<!-- CONTENT HERE -->
+<main>
+    <h1>Course Proposal Application</h1>
+
+    <form class="webform1" method="get" action="thanks.html">
+
+          <fieldset>
+            <legend>Applicant Information</legend>
+
+            <label>First Name:* <input type="text" name="firstName" required>
+            </label>
+
+            <label>Last Name:* <input type="text" name="lastName" required>
+            </label>
+
+            <label>Phone: <input type="tel" name="phone" placeholder=" e.g: 1234555555">
+            </label>
+
+            <label>Email:* <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+
+            <label>Website: <input type="url" name="website" placeholder="https://example.com">
+            </label>
+        </fieldset>
+
+         <fieldset>
+            <legend>Course Information</legend>
+
+            <div>Audience*</div>
+            <label class="form-label">Beginner <input type="radio" name="audience" value="beginner"></label>
+            <label class="form-label">Intermediate <input type="radio" name="audience" value="intermediate"></label>
+            <label class="form-label">Advanced <input type="radio" name="audience" value="advanced"></label>
+
+            <div>Software Needed*</div>
+            <label class="form-label">Photoshop<input type="checkbox" name="editing" value="yes"></label>
+            <label class="form-label">Coding<input type="checkbox" name="code" value="yes"></label>
+            <label class="form-label">InDesign<input type="checkbox" name="indesign" value="yes"></label>
+            <label class="form-label">Preprocessing<input type="checkbox" name="preprocessing" value="yes"></label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Funding</legend>
+            <label>Anticipated completed date: <input type="date" name="funding">
+            </label>
+
+            <label>Course Subject:* 
+                <select name="subject" required>
+                    <option value= "">Select a subject</option>
+                    <option value="webDesign">Web Design</option>
+                    <option value="webDevelopment">Web Development</option>
+                    <option value="graphicDesign">Graphic Design</option>
+                    <option value="photography">Photography</option>
+                    <option value="security">Cyber Security</option>
+                    <option value="dataAnalysis">Data Analysis</option>
+                    <option value="copyWriter">Email Copywriter</option>
+                    <option value="mediaManager">Social Media Manager</option>
+                </select>
+            </label>
+
+            <label>How many Authors: <input type="number" name="authors" min="1">
+            </label>
+        </fieldset>
+
+        <input type="submit" value="Propose My Course">
+
+    </form>
+        
+
+          
+        
+    </main>
+    
+<!-- FOOTER HERE -->   
+    <footer>
+        &copy; 2024 &bull; Paul Cheney &bull; 123-555-6789
+    </footer>
+<script src="js/scripts.js"></script>
+</body>
+</html>

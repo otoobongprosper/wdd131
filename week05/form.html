@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review</title>
+    <meta name="description" content="Product review form for feedback from customers to enhance better services">
+    <meta name="author" content="Oto-obong Inyang">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+       href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1 id="heading">Product Review</h1>
+
+        <nav>
+            <ul class="navigation">
+                <li><a href="#" id="home">Home</a></li>
+                <li><a href="#" id="about">About</a></li>
+                <li><a href="#" id="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+         <!-- Form fields will go here -->
+        <form class="review-form" method="get" action="review.html">
+
+            <fieldset>
+                <legend>Product Information</legend>
+           
+                <label for="attribute"> Product Name: <span class="required">*</span></label>
+                <select id="attribute" name="attribute" required>
+                    <option value="" disabled selected>Choose a Product &#9662;</option>
+                </select>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Rating</legend>
+
+                <div>Overall Rating: <span class="required">*</span></div>
+
+                <label class="rating" for="rating1"><input type="radio" id="rating1" name="rating" value="1" required> 
+                    &star;
+                </label>
+
+                <label class="rating" for="rating2"><input type="radio" id="rating2" name="rating" value="2"> 
+                    &star;&star;
+                </label>
+                
+                <label class="rating" for="rating3"><input type="radio" id="rating3" name="rating" value="3">
+                    &star;&star;&star;
+                </label>
+                
+                <label class="rating" for="rating4"><input type="radio" id="rating4" name="rating" value="4">
+                    &star;&star;&star;&star;
+                </label>
+                
+                <label class="rating" for="rating5"><input type="radio" id="rating5" name="rating" value="5">
+                    &star;&star;&star;&star;&star;
+                </label>
+                
+                
+                <label for="date">Date of Installation:<span class="required">*</span>
+                    <input type="date" id="date" name="date" placeholder="mm/dd/yyyy" required>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Useful Features</legend>
+
+                <div>Which of the following features do you find useful in the products? (Check all that apply)</div>
+
+                <label for="durable">
+                    <input type="checkbox" id="durable" name="usefulFeatures" value="durable">
+                    Durability
+                </label>
+
+                <label for="easy">
+                    <input type="checkbox" id="easy" name="usefulFeatures" value="easy to use">
+                    Ease of Use
+                </label>
+
+                <label for="perf">
+                    <input type="checkbox" id="perf" name="usefulFeatures" value="performance">
+                    Performance
+                </label>
+
+                <label for="design">
+                    <input type="checkbox" id="design" name="usefulFeatures" value="design">
+                    Design
+                </label>
+            </fieldset>
+
+        <fieldset>
+            <legend>Written Review</legend>
+
+            <label for="writtenReview">
+                Write your review (Optional):
+            </label>
+
+            <textarea
+                id="writtenReview"
+                name="writtenReview"
+                rows="8"
+                placeholder="Share your experience with this product...">
+            </textarea>
+        </fieldset>
+
+            <fieldset>
+                <legend>Customer Details</legend>
+
+                <label for="name">Your Name (optional): 
+                    <input type="text" id="name" name="name">
+                </label>
+
+                <label for="number">Your Phone Number (optional):
+                    <input type="tel" id="number" name="number" placeholder="e.g: 1234555555">
+                </label>
+            </fieldset>
+            
+            <input type="submit" value="Post Review">
+        </form>
+    </main>
+
+    <footer>    
+        <p>
+        &copy; <span id="current-date"></span> | Oto-obong Inyang | Akwa Ibom
+        State | Nigeria
+       </p>
+       <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>   
+</body>
+</html>
