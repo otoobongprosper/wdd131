@@ -2,8 +2,8 @@
     --primary-color: white;
     --secondary-color: blue;
     --required-color: #e83535;
-    --text-color: black;
-    --background-color: #eee;
+    --text-color: #0d0a0a;
+    --background-color: rgb(230, 230, 220);;
     --font-family: "Roboto", sans-serif;
     --border-color: #9e9494;
 }
