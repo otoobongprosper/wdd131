@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Budget | PET</title>
+
+    <meta name="description" content="Set your monthly budget and monitor your spending with PET.">
+    <meta name="author" content="Oto-obong Inyang">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/siteplan.css">
+
+</head>
+
+<body>
+
+    <header>
+       <div class="brand">
+            <img src="images/PET logo.webp" alt="PET Image Logo" width="100" height="100">
+            <h1>PersonalExpense Tracker</h1>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="expenses.html">Expenses</a></li>
+                <li><a href="budget.html" aria-current="page">Budget</a></li>
+                <li><a href="tips.html">Budget Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-intro">
+            <h2>Manage Your Budget</h2>
+            <p>Plan your spending and stay within your financial limits.</p>
+        </section>
+
+        <section class="budget-form-section">
+
+            <h2>Set Monthly Budget</h2>
+
+            <form id="budget-form">
+
+                <div class="form-group">
+                    <label for="budget-month">Select Month</label>
+                    <input
+                        type="month"
+                        id="budget-month"
+                        name="budget-month"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="budget-amount">Budget Amount (₦)</label>
+                    <input
+                        type="number"
+                        id="budget-amount"
+                        name="budget-amount"
+                        placeholder="Enter your monthly budget"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="btn">Save Budget</button>
+
+            </form>
+
+            <p id="budget-message" role="status" aria-live="polite"></p>
+
+        </section>
+
+        <section class="budget-overview">
+
+            <h2>Budget Overview</h2>
+
+            <div class="summary-cards">
+
+                <article class="card">
+                    <h3>Monthly Budget</h3>
+                    <p id="budget-total">₦0.00</p>
+                </article>
+
+                <article class="card">
+                    <h3>Total Spent</h3>
+                    <p id="budget-spent">₦0.00</p>
+                </article>
+
+                <article class="card">
+                    <h3>Available Balance</h3>
+                    <p id="budget-balance">₦0.00</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="budget-progress">
+
+            <h2>Spending Progress</h2>
+
+            <div
+                id="budget-progress-bar"
+                class="progress-bar"
+                role="progressbar"
+                aria-label="Monthly budget used"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+            >
+                <div id="budget-progress-fill"></div>
+            </div>
+
+            <p id="budget-progress-text">0% of your budget used.</p>
+
+            <p id="budget-status">Set a budget to monitor your spending.</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> PersonalExpense Tracker (PET).</p>
+        <p>Take control of your money, one expense at a time.</p>
+    </footer>
+
+</body>
+</html>
