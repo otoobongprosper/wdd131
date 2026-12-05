@@ -86,11 +86,11 @@ main p{
 
 .review-form{
     width: 100%;
-    background-color: var(--background-color);
     padding: 10px;
 }
 
 .review-form fieldset{
+      background-color: var(--background-color);
     border: 1px solid var(--border-color);
     border-radius: 5px;
     padding: 1rem 2%;
