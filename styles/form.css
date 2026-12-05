@@ -2,8 +2,8 @@
     --primary-color: white;
     --secondary-color: blue;
     --required-color: #e83535;
-    --text-color: #0d0a0a;
-    --background-color: #eee;
+    --text-color: black;
+    --background-color: #fcf9f9;
     --font-family: "Roboto", sans-serif;
     --border-color: #9e9494;
 }
@@ -90,7 +90,7 @@ main p{
 }
 
 .review-form fieldset{
-      background-color: var(--background-color);
+    background-color: var(--background-color);
     border: 1px solid var(--border-color);
     border-radius: 5px;
     padding: 1rem 2%;
@@ -111,14 +111,16 @@ main p{
 }
 
 .review-form label{
+    
     display: block;
     padding-top: 1rem;
     font-size: .9rem;
+    font-weight: 600;
     color: var(--text-color);
 }
 
 .review-form div{
-    font-size: .9rem;
+    font-size: 1.2rem;
 }
 
 /* FORM INPUTS */
