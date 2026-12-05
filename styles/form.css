@@ -180,7 +180,7 @@ main p{
 
 .review-form input[type="submit"]{
     display: block;
-    background-color: var(--required-color);
+    background-color: var(--text-color);
     color: var(--primary-color);
     border: none;
     border-radius: 5px;

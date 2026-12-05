@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PET | PersonalExpense Tracker</title>
+
+    <meta name="description" content="Manage your personal expenses, monitor your budget and take control of your money with PET.">
+    <meta name="author" content="Oto-obong Inyang">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/siteplan.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <a href="index.html" class="logo">PET</a>
+            <h1>PersonalExpense Tracker</h1>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="expenses.html">Expenses</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="tips.html">Budget Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <div>
+                <h2>Welcome to PET</h2>
+                <p>Take control of your money, one expense at a time.</p>
+                <p>Track your spending, manage your budget and make better financial decisions.</p>
+
+                <a href="expenses.html" class="btn">Start Tracking</a>
+            </div>
+        </section>
+
+        <section class="dashboard">
+            <h2>Monthly Spending Summary</h2>
+
+            <div class="summary-cards">
+
+                <article class="card">
+                    <h3>Total Expenses</h3>
+                    <p id="total-expenses">₦0.00</p>
+                </article>
+
+                <article class="card">
+                    <h3>Monthly Budget</h3>
+                    <p id="monthly-budget">₦0.00</p>
+                </article>
+
+                <article class="card">
+                    <h3>Remaining Balance</h3>
+                    <p id="remaining-balance">₦0.00</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="recent-expenses">
+            <div class="section-heading">
+                <h2>Recent Expenses</h2>
+                <a href="expenses.html">View All</a>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recent-expenses-list">
+                        <tr>
+                            <td colspan="4">No expenses recorded yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="budget-tip">
+            <h2>Financial Tip</h2>
+            <p>Small daily expenses can add up. Record every expense to understand where your money goes.</p>
+            <a href="tips.html">Explore More Budget Tips</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> PersonalExpense Tracker (PET).</p>
+        <p>Take control of your money, one expense at a time.</p>
+    </footer>
+
+</body>
+</html>
