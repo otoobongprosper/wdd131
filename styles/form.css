@@ -1,7 +1,7 @@
 :root{
     --primary-color: white;
     --secondary-color: blue;
-    --required-color: #e83535;
+    --required-color: red;
     --text-color: #0d0a0a;
     --background-color: rgb(230, 230, 220);;
     --font-family: "Roboto", sans-serif;
@@ -171,7 +171,7 @@ main p{
 /* FORM VALIDATION */
 
 .review-form input:required{
-    border-bottom: 2px solid red;
+    border-bottom: 2px solid var(--required-color);
 }
 
 .review-form input:valid{
@@ -186,7 +186,7 @@ main p{
     border-radius: 5px;
     padding: .8rem;
     width: 96%;
-    max-width: 30rem; 
+    max-width: 20rem; 
     margin: 2rem auto; 
     font-size: 1rem;
    
