@@ -4,7 +4,9 @@
 
 /*----------- NAVIGATION --------------*/
 
-    nav ul li {border: none;}
-    nav ul li a{padding: .5rem 2rem;}
+    .navigation li {
+        border: none;}
+
+    .navigation li a{padding: .5rem 2rem;}
     
 }
