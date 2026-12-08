@@ -22,11 +22,14 @@ body{
 }
 
 header{
-    background-color: var(--primary-color);
-    color: var(--secondary-color);
+    background-color: var(--border);
+    color: var(--primary-color);
     padding: 1rem;
     text-align: center;
     margin-top: 5px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 3px 10px rgba(23, 77, 56, 0.06);
 }
 
 header p{
@@ -48,13 +51,8 @@ header h1{
   
 }
 
-.logo{
-    border: 2px solid var(--secondary-color);
-    border-radius: 20px;
-    font-style: italic;
-    font-weight: 800;
-    font-size: 20px;
-    padding: 20px;
+.brand img{
+   object-fit: cover;
 }
 
 h2{
@@ -172,17 +170,19 @@ ul{
 }
 
 .wf-block-nav{
-    background-color: var(--primary-color);
-    color: var(--secondary-color);
+    background-color: var(--border);
+    color: var(--primary-color);
     padding: 0.55rem 0.35rem;
+    border: 1px solid var(--border);
+    box-shadow: 0 3px 10px rgba(23, 77, 56, 0.06);
     border-radius: 0.3rem;
     margin: 0;
 }
 
 .wf-block{
-    background: var(--secondary-color);
+    background: var(--text-color);
     border: 1px solid var(--border);
-    color: var(--text-color);
+    color: var(--secondary-color);
     border-radius: 5px;
     padding: 0.55rem 0.35rem;
     margin: 0.4rem 0;
@@ -195,13 +195,13 @@ ul{
 } 
 
 .wf-nav {
-    background: var(--primary);
-    color: white;
+    background: var(--primary --primary-color);
+    color: var(--secondary-color);
 }
 
 .wf-accent {
     background: #FCE5D1;
-    border-color: var(--accent);
+    border-color: var(--border);
 }
 
 .wf-row {
