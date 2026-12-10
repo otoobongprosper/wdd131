@@ -1,7 +1,16 @@
 
-// =============================================
-// 1. PET DATA MANAGEMENT
-// =============================================
+// store the selected element that are going to be used
+const mainnav = document.querySelector('.nav');
+const hambutton = document.querySelector('#menu');
+
+// add event listener to the hamberg button and call back function that toggle the list element
+
+hambutton.addEventListener('click', () => {
+    mainnav.classList.toggle('show');
+    hambutton.classList.toggle('show');
+});
+
+// pet data managaement
 
 const PET = {
 

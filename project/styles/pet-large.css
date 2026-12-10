@@ -1,0 +1,62 @@
+
+
+@media screen and (min-width: 600px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 15px 6%;
+    }
+
+    .brand {
+       width: auto;;
+    }
+
+    .brand h1 {
+        font-size: 2.5rem;
+    }
+
+    .nav ul {
+        flex-direction: row;
+        justify-content: flex-end;
+        gap: 10px;
+        list-style: none;
+    }
+
+    #menu{
+        display: none;
+    }
+
+    .nav {
+        display: block;
+        gap: 3rem;   
+        width: 100%;
+        max-width: 30rem;
+    }
+
+    main {
+        width: 88%;
+        max-width: 1150px;
+        margin: 35px auto;
+        min-height: 65vh;
+    }
+
+    .page-intro {
+        padding: 35px;
+    }
+
+
+    .form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .summary-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tips-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+
+}
