@@ -1,16 +1,11 @@
 
 // =============================================
-// PERSONAL EXPENSE TRACKER (PET)
-// Main Application JavaScript
-// =============================================
-
-
-// =============================================
 // 1. PET DATA MANAGEMENT
 // =============================================
 
 const PET = {
 
+    // creating customise property
     expenseKey: "PET_expenses",
     budgetKey: "PET_budgets",
 
@@ -550,9 +545,7 @@ function initializeExpensePage() {
     }
 
 
-    // -----------------------------------------
-    // DELETE EXPENSE
-    // -----------------------------------------
+// Delete expenses
 
     function deleteExpense(id) {
 
@@ -586,9 +579,7 @@ function initializeExpensePage() {
 }
 
 
-// =============================================
-// 5. BUDGET MANAGEMENT
-// =============================================
+// Manage Budget
 
 function initializeBudgetPage() {
 
@@ -614,9 +605,7 @@ function initializeBudgetPage() {
     }
 
 
-    // -----------------------------------------
-    // DISPLAY BUDGET
-    // -----------------------------------------
+// Display Budget
 
     function displayBudget() {
 
