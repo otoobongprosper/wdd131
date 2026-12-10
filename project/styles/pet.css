@@ -30,7 +30,6 @@ html {
 
 body {
     font-family: 'Roboto', sans-serif;
-    background-color: var(--background-color);
     color: var(--text-color);
     line-height: 1.6;
     min-height: 100vh;
@@ -63,7 +62,6 @@ header {
     justify-content: space-between;
     gap: 20px;
     flex-wrap: wrap;
-     border: 1px solid var(--border);
     box-shadow: var(--shadow);
 }
 
@@ -119,7 +117,7 @@ nav a:hover{
 
 .welcome p{
     text-align: center;
-    font-style:oblique;
+    font-style: oblique;
 }
 
 .welcome a, .budget-tip a { 
@@ -195,8 +193,6 @@ section h2 {
     cursor: pointer;
 }
 
-
-
 .budget-tip p {
     margin-left: 20px;
     margin-bottom: 20px;
@@ -264,7 +260,6 @@ select {
     width: 100%;
     max-width: 30rem;
     padding: 12px;
-    border: 1px solid var(--border-color);
     border-radius: 6px;
     background-color: var(--secondary-color);
     color: var(--text-color);
@@ -342,7 +337,8 @@ th,
 td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid var(--border-color);
+    border: 1px solid var(--muted-color);
+   
 }
 
 tbody tr:hover {
@@ -401,10 +397,13 @@ td button {
 /* Budget-tips styling */
 
 .tip-card.featured-tip{
+    position: relative;
     background-color: var(--tertiary-color);
+    overflow: hidden;
 }
 
 .tip-card.featured-tip h3{
+    color: var(--primary-color);
     text-align: center;
     font-size: 1.4rem;
 }
@@ -424,7 +423,22 @@ td button {
     gap: 20px;
 }
 
+
+.tips-background-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+    z-index: -1;
+    pointer-events: none;
+}
+
 .tip-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
     background-color: var(--primary-color);
     padding: 25px;
     border-radius: 5px;
@@ -451,7 +465,23 @@ td button {
     font-weight: 800;
 }
 
+.source{
+    padding: 20px;
+}
+
+.source ul{
+    margin-left: 10px;
+}
+
+.source li{
+    color: var(--text-color);
+}
 /* footer designing */
+
+.ref a{
+    color: var(--tertiary-color);
+    font-weight: 800;
+}
 
 footer {
     background-color: var(--primary-color);

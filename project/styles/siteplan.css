@@ -202,7 +202,7 @@ ul{
 } 
 
 .wf-nav {
-    background: var(--primary --primary-color);
+    background-color: var(--primary --primary-color);
     color: var(--secondary-color);
 }
 

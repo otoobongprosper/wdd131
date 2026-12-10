@@ -817,7 +817,7 @@ function initializeTipsPage() {
 
     if (!tipsSection) return;
 
-
+    
     const tips = [
 
         {
